@@ -562,16 +562,8 @@
         "pattern": "+5V"
       },
       {
-        "netclass": "+5V",
-        "pattern": "VBUS"
-      },
-      {
         "netclass": "Default",
         "pattern": "GND"
-      },
-      {
-        "netclass": "Default",
-        "pattern": ""
       }
     ]
   },
@@ -671,6 +663,12 @@
           "label": "Sim.Pins",
           "name": "Sim.Pins",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -721,7 +719,7 @@
         "uuid": "d8c36972-bbf1-4bcf-89e9-098f4d061a78"
       }
     ],
-    "used_designators": "J1,J13,D5-6,U4",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
