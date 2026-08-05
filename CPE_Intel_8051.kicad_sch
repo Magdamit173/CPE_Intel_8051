@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "d8c36972-bbf1-4bcf-89e9-098f4d061a78")
 	(paper "A4")
+	(title_block
+		(title "CPE_Intel_8051")
+		(date "2026-08-06")
+		(rev "Revision 1.2 - THT Version")
+	)
 	(lib_symbols
 		(symbol "AT89S52-24PU:_AT89S52-24PU"
 			(exclude_from_sim no)
@@ -2051,6 +2056,483 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x09_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x09_Socket"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x09, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x09_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 10.16) (xy -0.508 10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 7.62) (xy -0.508 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy -0.508 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -7.62) (xy -0.508 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -10.16) (xy -0.508 -10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 9.652)
+					(mid -0.5058 10.16)
+					(end 0 10.668)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 7.112)
+					(mid -0.5058 7.62)
+					(end 0 8.128)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 4.572)
+					(mid -0.5058 5.08)
+					(end 0 5.588)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -8.128)
+					(mid -0.5058 -7.62)
+					(end 0 -7.112)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -10.668)
+					(mid -0.5058 -10.16)
+					(end 0 -9.652)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 10.16 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4523,7 +5005,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 151.13) (xy 107.95 151.13)
+			(xy 104.14 151.13) (xy 109.22 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4563,7 +5045,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 148.59) (xy 107.95 148.59)
+			(xy 104.14 148.59) (xy 109.22 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4673,7 +5155,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 143.51) (xy 107.95 143.51)
+			(xy 104.14 143.51) (xy 109.22 143.51)
 		)
 		(stroke
 			(width 0)
@@ -4740,6 +5222,16 @@
 			(type default)
 		)
 		(uuid "537f61b3-90ae-4e29-b2c6-c77922ae5f94")
+	)
+	(wire
+		(pts
+			(xy 104.14 156.21) (xy 109.22 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5496c9b2-c34e-4cf5-86d4-e803d2f1f02a")
 	)
 	(wire
 		(pts
@@ -4833,7 +5325,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 135.89) (xy 107.95 135.89)
+			(xy 104.14 135.89) (xy 109.22 135.89)
 		)
 		(stroke
 			(width 0)
@@ -5103,7 +5595,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 146.05) (xy 107.95 146.05)
+			(xy 104.14 146.05) (xy 109.22 146.05)
 		)
 		(stroke
 			(width 0)
@@ -5193,7 +5685,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 153.67) (xy 107.95 153.67)
+			(xy 104.14 153.67) (xy 109.22 153.67)
 		)
 		(stroke
 			(width 0)
@@ -5483,7 +5975,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 138.43) (xy 107.95 138.43)
+			(xy 104.14 138.43) (xy 109.22 138.43)
 		)
 		(stroke
 			(width 0)
@@ -5633,7 +6125,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 140.97) (xy 107.95 140.97)
+			(xy 104.14 140.97) (xy 109.22 140.97)
 		)
 		(stroke
 			(width 0)
@@ -5986,6 +6478,30 @@
 		(uuid "166972bc-10c0-40f6-a6be-c234247cd0d9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 198.461 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "RESET"
+		(shape input)
+		(at 104.14 156.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "189a2f9e-6884-4d89-a4ec-dd435f1c3f82")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.4097 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6407,7 +6923,7 @@
 	)
 	(global_label "P1.0"
 		(shape input)
-		(at 105.41 135.89 180)
+		(at 104.14 135.89 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6417,7 +6933,7 @@
 		)
 		(uuid "3f2cd037-483d-478f-af83-597b3096c64e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.131 135.89 0)
+			(at 96.861 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6527,7 +7043,7 @@
 	)
 	(global_label "P1.3"
 		(shape input)
-		(at 105.41 143.51 180)
+		(at 104.14 143.51 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6537,7 +7053,7 @@
 		)
 		(uuid "4d7dc6f9-7296-487a-b643-e92de10847b0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.131 143.51 0)
+			(at 96.861 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6623,7 +7139,7 @@
 	)
 	(global_label "P1.2"
 		(shape input)
-		(at 105.41 140.97 180)
+		(at 104.14 140.97 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6633,7 +7149,7 @@
 		)
 		(uuid "5d4f6ac6-c700-41a5-bc2f-be6ef28f54d9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.131 140.97 0)
+			(at 96.861 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7007,7 +7523,7 @@
 	)
 	(global_label "P1.5"
 		(shape input)
-		(at 105.41 148.59 180)
+		(at 104.14 148.59 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7017,7 +7533,7 @@
 		)
 		(uuid "adc2f73c-8dff-4941-a693-f6f93f8fde73")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.131 148.59 0)
+			(at 96.861 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7031,7 +7547,7 @@
 	)
 	(global_label "P1.6"
 		(shape input)
-		(at 105.41 151.13 180)
+		(at 104.14 151.13 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7041,7 +7557,7 @@
 		)
 		(uuid "adce5cc9-5815-4dda-81a3-1d71b2a687ce")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.131 151.13 0)
+			(at 96.861 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7535,7 +8051,7 @@
 	)
 	(global_label "P1.4"
 		(shape input)
-		(at 105.41 146.05 180)
+		(at 104.14 146.05 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7545,7 +8061,7 @@
 		)
 		(uuid "ef42fc0a-5234-4f40-a0d4-9f4dee505042")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.131 146.05 0)
+			(at 96.861 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7583,7 +8099,7 @@
 	)
 	(global_label "P1.1"
 		(shape input)
-		(at 105.41 138.43 180)
+		(at 104.14 138.43 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7593,7 +8109,7 @@
 		)
 		(uuid "f3520e50-e783-4b31-b522-d364ce1051f6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.131 138.43 0)
+			(at 96.861 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7631,7 +8147,7 @@
 	)
 	(global_label "P1.7"
 		(shape input)
-		(at 105.41 153.67 180)
+		(at 104.14 153.67 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7641,7 +8157,7 @@
 		)
 		(uuid "fe56e52a-9ac0-496a-aeab-ba17ae7958e1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.131 153.67 0)
+			(at 96.861 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8241,106 +8757,6 @@
 			(project "CPE_Intel_8051"
 				(path "/d8c36972-bbf1-4bcf-89e9-098f4d061a78"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x08_Socket")
-		(at 113.03 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "177353c1-eef4-4b67-83b9-93eef1502cbe")
-		(property "Reference" "J9"
-			(at 114.3 143.5099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PORT 1"
-			(at 114.3 146.0499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
-			(at 113.03 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x08, script generated"
-			(at 113.03 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "329da8cc-4e63-4ce3-a136-f03eec837684")
-		)
-		(pin "1"
-			(uuid "7cf2e30c-9f3b-48a4-9518-e576e2339a74")
-		)
-		(pin "3"
-			(uuid "7fa11e4f-9770-458f-9bd6-84f4d9edc928")
-		)
-		(pin "2"
-			(uuid "db570b57-aa05-4ed9-bccb-cf89e1fb733b")
-		)
-		(pin "4"
-			(uuid "2d517b7f-7af4-4eb8-a5ed-3ef73c70dc55")
-		)
-		(pin "5"
-			(uuid "573c12c3-12df-4a35-8017-2db336ada404")
-		)
-		(pin "7"
-			(uuid "6c096e29-bbbb-4a44-9d33-7d94cacf4d26")
-		)
-		(pin "8"
-			(uuid "1db63908-3cd4-4b02-8ca1-0ca8b58207d8")
-		)
-		(instances
-			(project "CPE_Intel_8051"
-				(path "/d8c36972-bbf1-4bcf-89e9-098f4d061a78"
-					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -9505,6 +9921,109 @@
 			(project "CPE_Intel_8051"
 				(path "/d8c36972-bbf1-4bcf-89e9-098f4d061a78"
 					(reference "Y1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x09_Socket")
+		(at 114.3 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62e54e89-855b-4951-ad0e-060537958ec0")
+		(property "Reference" "J1"
+			(at 115.57 144.7799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PORT 1"
+			(at 115.57 147.3199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical"
+			(at 114.3 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x09, script generated"
+			(at 114.3 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "8e17e79a-ee75-4524-bac2-4b8c5caaa9ce")
+		)
+		(pin "1"
+			(uuid "78df9d9a-5d61-41da-90bb-d1fecbf24b83")
+		)
+		(pin "3"
+			(uuid "8bb2c23d-cd67-4148-898d-357151d8c454")
+		)
+		(pin "2"
+			(uuid "74228642-c59c-48f2-ab06-6fc349ac27e6")
+		)
+		(pin "9"
+			(uuid "27e8f89e-35cc-43e0-8398-850b52d72493")
+		)
+		(pin "6"
+			(uuid "481c284d-bfe4-4038-be00-c8227988ef95")
+		)
+		(pin "7"
+			(uuid "a12614e4-ae02-4647-b2be-e419b8ac49ad")
+		)
+		(pin "5"
+			(uuid "5f69722b-1e0d-4fde-a444-fbe85f923abf")
+		)
+		(pin "8"
+			(uuid "61c9334b-73a3-441d-acf6-b2eacfc08283")
+		)
+		(instances
+			(project "CPE_Intel_8051"
+				(path "/d8c36972-bbf1-4bcf-89e9-098f4d061a78"
+					(reference "J1")
 					(unit 1)
 				)
 			)
